@@ -1,0 +1,29 @@
+.roboto-gamm {
+  font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 100;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}
+
+i.fa-solid{
+  margin-right: 5px;
+}
+
+a.disabled{
+  background-color: blue
+}
+
+.fade-out{
+  opacity: 0;
+  transition: opacity 5s ease-out; 
+}
+
+.p1{
+  padding-top: 7px;
+}
+
+table, th, td {
+  border: 1px solid black;
+}
